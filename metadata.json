@@ -1,0 +1,6 @@
+{
+  "name": "VDF Studio",
+  "description": "Przeglądarkowy edytor archiwów VDF/MOD dla Gothic 1 i Gothic 2 z obsługą rozpakowywania, pakowania, podglądu i podmiany tekstur -C.TEX, edytora skryptów oraz inspektora Hex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
